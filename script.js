@@ -1,0 +1,1 @@
+function copyDiscord(){navigator.clipboard.writeText('arnault77');const b=document.querySelector('#copyBtn');if(b){b.textContent='Copied: arnault77';setTimeout(()=>b.textContent='Copy Discord Username',1800)}}
